@@ -1,50 +1,83 @@
 # Asset Tracking System
 
-A comprehensive web-based asset tracking system for managing organizational assets efficiently.
+A simple Asset Tracking System built using React and Vite.  
+This dashboard helps manage company assets with search, filters, category tracking, and asset status overview.
 
-## Features
+---
 
-- ✅ Add, Edit, Delete, and View Assets
-- ✅ Search and Filter Assets
-- ✅ Asset Status Tracking (Available, Assigned, Maintenance, Retired)
-- ✅ Assign Assets to Users
-- ✅ Asset Categories and Locations
-- ✅ Dashboard with Statistics
-- ✅ Modern, Responsive UI
+## 🚀 Features
+- 📊 **Dashboard Overview** (Total Assets, Available, Assigned, Maintenance, Retired)
+- ➕ **Add New Assets**
+- 📝 **Edit & Delete Assets**
+- 🔍 **Search** by name, serial number, or description
+- 📂 **Filter** by Category or Asset Status
+- 💻 Modern, responsive UI
+- ⚡ Built using Vite for fast development
 
-## Tech Stack
+---
 
-- **Frontend**: React + Vite
-- **Backend**: Node.js + Express
-- **Database**: SQLite
+## 📦 Tech Stack
+- **React + Vite**
+- **Node.js / Express**
+- **JavaScript**
+- **HTML / CSS**
+- **Git & GitHub**
 
-## Installation
+---
 
-1. Install all dependencies:
-```bash
-npm run install-all
-```
+## 🛠️ How to Run the Project Locally
 
-2. Start the development server:
-```bash
+### 1️⃣ Clone the repository
+git clone https://github.com/Mahak-12agrawal/web
+
+shell
+Copy code
+
+### 2️⃣ Install dependencies
+cd web/client
+npm install
+
+shell
+Copy code
+
+### 3️⃣ Run the development server
 npm run dev
-```
 
-This will start both the backend server (port 3001) and frontend (port 5173).
+yaml
+Copy code
 
-## Usage
+Then open website at:
 
-1. Open your browser and navigate to `http://localhost:5173`
-2. Start adding assets with details like name, serial number, category, location, etc.
-3. Track asset status and assign them to users
-4. Use the search and filter features to find specific assets
+👉 http://localhost:5173
 
-## Project Structure
+---
 
-```
-asset-tracking-system/
-├── server/          # Backend API
-├── client/          # React Frontend
-└── README.md
-```
+## 📁 Project Structure
+web/
+│── client/ # Frontend (React + Vite)
+│── server/ # Backend (Node.js API)
+│── package.json
+│── README.md
+│── .gitignore
+
+yaml
+Copy code
+
+---
+
+## 🧠 What I Learned
+- Building components in React
+- Using Vite for fast frontend development
+- Managing project code using Git and GitHub
+- Implementing search & filtering in UI
+
+---
+
+## 📌 Repository Link
+https://github.com/Mahak-12agrawal/web
+
+---
+
+⭐ *Feel free to explore the project and suggest improvements!*
+
 
